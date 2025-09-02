@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zelda: Breath of the Wild</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      color: white;
+      position: relative;
+      z-index: 0;
+    }
+
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.4); 
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #88c070;
+      text-shadow: 0 0 10px rgba(136, 192, 112, 0.6);
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(10, 30, 20, 0.6);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(136, 192, 112, 0.3);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #ffffff;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(136, 192, 112, 0.1);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(136, 192, 112, 0.3);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #88c070;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: gray;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(136, 192, 112, 0.2);
+      color: #88c070;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: white;
+      margin-top: 3rem;
+    }
+
+    a {
+      color: #88c070;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/Zelda.mp4.mp4" type="video/mp4">
+</video>
+
+  <header>
+    <h1>Zelda: Breath of the Wild</h1>
+  </header>
+
+  <main>
+    <section class="description">
+      <p id="graficos">
+  Breath of the Wild deslumbra con una estética de acuarela y una dirección artística que mezcla lo tradicional y lo onírico. Cada rincón de Hyrule, desde desiertos abrasadores hasta bosques encantados, transmite serenidad y asombro. La iluminación dinámica, los efectos de clima y el ciclo día-noche convierten al mundo en un ecosistema vivo, no solo un telón de fondo.
+</p>
+
+<p id="historia">
+  La narrativa se despliega en fragmentos: recuerdos dispersos, diarios antiguos y diálogos con personajes clave. Link despierta sin memoria tras el cataclismo y debe reconstruir tanto su identidad como la historia perdida de Hyrule. Es una trama que premia la exploración emocional y la conexión personal con los eventos pasados.
+</p>
+
+<p id="jugabilidad">
+  La libertad absoluta define la experiencia: puedes escalar cualquier superficie, planear entre montañas o usar el entorno a tu favor con físicas realistas. No hay una única forma correcta de superar un obstáculo. Las mecánicas elementales —como el fuego que se propaga o la electricidad que se transmite— convierten cada desafío en una oportunidad para la creatividad.
+</p>
+
+<p id="personajes">
+  Link, aunque silencioso, se expresa a través de sus actos heroicos y su conexión con los demás. Zelda, compleja y vulnerable, representa un nuevo enfoque del personaje, enfrentando el peso de su destino. Los campeones —Mipha, Revali, Daruk y Urbosa— aportan carisma, historia y legado, haciendo del pasado un motor emocional constante.
+</p>
+
+<p id="exploracion">
+  Hyrule no se explora, se descubre. Cada colina puede esconder un santuario, una historia, o una vista inolvidable. Las misiones surgen de forma natural, guiadas por la curiosidad más que por marcadores. El diseño del mundo recompensa la observación y la intuición, logrando una experiencia donde perderse es parte esencial del viaje.
+</p>
+
+<p id="decisiones">
+  Aunque no hay decisiones morales tradicionales, la estructura abierta del juego convierte cada acción en una elección significativa. ¿Ir directo a Ganon? ¿Explorar los recuerdos primero? ¿Dominar los santuarios o ignorarlos? Tú defines el orden, el ritmo y el tono de la aventura, haciendo de cada partida una historia distinta.
+</p>
+
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

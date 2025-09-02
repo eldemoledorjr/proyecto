@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Last of Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      color: #f4f1e9;
+      position: relative;
+      z-index: 0;
+    }
+
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.3) sepia(0.6);
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #b93a32;
+      text-shadow: 0 0 10px rgba(185, 58, 50, 0.7);
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(57, 37, 31, 0.7);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(185, 58, 50, 0.5);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #f4f1e9;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(185, 58, 50, 0.15);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(185, 58, 50, 0.5);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #b93a32;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #d7cbc0;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(185, 58, 50, 0.3);
+      color: #b93a32;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: #f4f1e9;
+      margin-top: 3rem;
+    }
+
+    a {
+      color: #b93a32;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/The-last-of-us-2.mp4.mp4" type="video/mp4">
+  </video>
+
+  <header>
+    <h1>The Last of Us</h1>
+  </header>
+
+  <main>
+    <section class="description">
+      <p id="graficos">
+  <strong>The Last of Us</strong> ofrece gráficos realistas y cuidadosamente detallados que capturan la decadencia de un mundo post-apocalíptico con una precisión sobrecogedora. Desde la vegetación que invade las ciudades abandonadas hasta los gestos sutiles en los rostros de los personajes, cada elemento visual está diseñado para reforzar el tono emocional del juego. La iluminación dinámica, las partículas ambientales y los efectos climáticos elevan la inmersión a un nivel cinematográfico.
+</p>
+
+<p id="historia">
+  La narrativa sigue a Joel y Ellie en un viaje a través de un Estados Unidos colapsado por una pandemia fúngica. Lo que comienza como una misión de supervivencia evoluciona hacia una exploración profunda de la conexión humana, el sacrificio y la moralidad en tiempos extremos. El guion está magistralmente construido, con diálogos que reflejan el peso de las pérdidas y decisiones difíciles, y momentos de ternura que contrastan con la brutalidad del mundo exterior.
+</p>
+
+<p id="jugabilidad">
+  El juego combina sigilo, combate visceral y exploración en un entorno semi-abierto, donde cada encuentro puede ser letal. La gestión de recursos es clave: fabricar armas improvisadas, conservar munición y decidir cuándo luchar o evadir son decisiones constantes. El diseño de niveles fomenta la creatividad y adaptabilidad del jugador, y los enemigos, tanto humanos como infectados, presentan patrones inteligentes que desafían cada aproximación táctica.
+</p>
+
+<p id="personajes">
+  Joel y Ellie no solo son los protagonistas; son el corazón emocional del juego. Sus personalidades, marcadas por el trauma y la esperanza, evolucionan de forma palpable a lo largo de la historia. A su alrededor, un elenco de personajes secundarios —como Tess, Bill o Marlene— añaden capas de complejidad moral y narrativa. Las interpretaciones de voz y captura facial aportan una humanidad rara vez vista en videojuegos.
+</p>
+
+<p id="exploracion">
+  Aunque el camino principal está definido, el mundo de <em>The Last of Us</em> está lleno de rincones opcionales que recompensan la curiosidad. Documentos, grabaciones y objetos personales revelan historias ocultas de quienes alguna vez vivieron allí, enriqueciendo la ambientación y profundizando el contexto. La exploración también es crucial para encontrar recursos, mejoras y secretos que marcan la diferencia en la supervivencia.
+</p>
+
+<p id="decisiones">
+  Aunque no cuenta con un sistema de decisiones ramificadas, cada elección en combate o exploración influye directamente en cómo se vive cada escena. La forma en que el jugador aborda los enfrentamientos, interactúa con el entorno y protege a Ellie moldea la narrativa emocional. El final, aunque fijo, plantea dilemas éticos que siguen resonando mucho después de haber terminado el juego.
+</p>
+
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elden Ring</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      color: white;
+      position: relative;
+      z-index: 0;
+    }
+
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.4); 
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  color: #ffcc00;
+  text-shadow: 0 0 15px rgba(254, 204, 0, 0.8);
+}
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(43, 33, 24, 0.8); 
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #ffffff;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(66, 45, 33, 0.8); 
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #d4af37;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: gray;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(212, 175, 55, 0.2);
+      color: #d4af37;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: white;
+      margin-top: 3rem;
+    }
+
+    a {
+      color: #d4af37;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/Elden-Ring.mp4.mp4" type="video/mp4">
+  </video>
+
+  <header>
+    <h1>Elden Ring</h1>
+  </header>
+
+  <main>
+    <section class="description">
+     <p id="graficos">
+  Elden Ring es una obra de arte visual, con paisajes asombrosos, una iluminación dinámica y efectos mágicos que te sumergen en su mundo lleno de peligros y maravillas. Desde ruinas antiguas hasta llanuras cubiertas de niebla, cada entorno está meticulosamente diseñado para evocar una sensación de misterio y grandeza. Las criaturas y enemigos presentan animaciones fluidas y diseños únicos que refuerzan la atmósfera épica del juego.
+</p>
+
+<p id="historia">
+  La narrativa de Elden Ring te lleva a un mundo devastado por la corrupción, donde tú, el Sinluz, debes restaurar el orden enfrentándote a poderosos semidioses. Cada fragmento de la historia se revela a través del entorno, el diálogo críptico de los NPC y descripciones en objetos. Esta narrativa indirecta fomenta la curiosidad y el descubrimiento, permitiendo a los jugadores construir su propia interpretación del lore.
+</p>
+
+<p id="jugabilidad">
+  Una experiencia desafiante y gratificante. Elden Ring combina combates estratégicos, exploración libre y encuentros épicos que pondrán a prueba tus habilidades. La variedad de estilos de juego es impresionante: puedes optar por el sigilo, la magia o el combate cuerpo a cuerpo. Además, su sistema de progresión y personalización permite una inmersión profunda en la construcción de tu personaje ideal.
+</p>
+
+<p id="personajes">
+  Los personajes de Elden Ring están llenos de profundidad y misterio, desde aliados impredecibles hasta enemigos imponentes que definieron la historia del mundo. Cada uno tiene su propia agenda, emociones y conflictos internos que influyen en sus acciones. Algunos te ofrecerán ayuda, otros te traicionarán sin previo aviso. Interactuar con ellos es una parte fundamental del viaje.
+</p>
+
+<p id="exploracion">
+  Cada rincón del vasto mundo abierto de Elden Ring está lleno de secretos, desafíos y recompensas. Una experiencia de exploración incomparable. No hay marcadores forzados: los jugadores son guiados por su curiosidad, recompensados constantemente por desviarse del camino principal y atreviéndose a lo desconocido. Desde mazmorras ocultas hasta tesoros olvidados, la exploración es clave.
+</p>
+
+<p id="decisiones">
+  Las decisiones en Elden Ring afectan profundamente el mundo y su narrativa. Cada elección te lleva más cerca de tu destino. Dependiendo de tus acciones, los finales pueden cambiar significativamente, afectando no solo tu personaje, sino el destino del mundo entero. Estas decisiones no siempre son obvias, lo que añade peso a cada momento crítico en tu travesía.
+</p>
+
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Elden Ring - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

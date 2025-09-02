@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Astro Bot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      color: white;
+      position: relative;
+      z-index: 0;
+    }
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.4); 
+    }
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #00aaff;
+      text-shadow: 0 0 10px rgba(0, 170, 255, 0.6);
+    }
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .description {
+      flex: 2;
+      background-color: rgba(17, 34, 51, 0.6);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 170, 255, 0.3);
+    }
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #ffffff;
+    }
+    .sidebar {
+      flex: 1;
+      background: rgba(0, 170, 255, 0.1);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 170, 255, 0.3);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+    .sidebar h3 {
+      color: #00aaff;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: gray;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+    .sidebar a:hover {
+      background: rgba(0, 170, 255, 0.2);
+      color: #00aaff;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: white;
+      margin-top: 3rem;
+    }
+    a {
+      color: #00aaff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 900px) {
+      main { flex-direction: column; }
+      .sidebar { position: static; }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/Astro-Bot.mp4.mp4" type="video/mp4">
+  </video>
+
+  <header>
+    <h1>Astro Bot</h1>
+  </header>
+
+  <main>
+    <section class="description">
+      <p id="graficos">
+        Astro Bot es una explosión visual de color y creatividad. Cada nivel parece sacado de un parque temático digital, con escenarios vibrantes y animaciones fluidas. El diseño artístico combina elementos tecnológicos con un encanto caricaturesco que le da una identidad única. Las texturas son nítidas, los efectos de iluminación juegan con el entorno y los pequeños detalles —como las expresiones del propio Astro o las partículas en el aire— enriquecen una experiencia que es tan agradable de ver como de jugar. Además, el uso del HDR y la resolución 4K en consolas compatibles realza aún más los efectos visuales, haciendo que cada mundo cobre vida con una claridad sorprendente.
+      </p>
+
+      <p id="historia">
+        La historia de Astro Bot es sencilla pero entrañable: Astro debe reunir a su tripulación, que ha sido esparcida por distintos mundos después de un accidente en su nave espacial. Aunque no hay grandes giros argumentales ni conflictos dramáticos, el juego logra contar una aventura conmovedora y efectiva gracias a su carisma visual, su música alegre y la simpatía del protagonista. Las cinemáticas intermedias, aunque breves, refuerzan la conexión emocional con los personajes, y el viaje de Astro transmite un mensaje universal de amistad, cooperación y perseverancia.
+      </p>
+
+      <p id="jugabilidad">
+        La jugabilidad de Astro Bot es un ejemplo sobresaliente de cómo utilizar al máximo las capacidades de una consola. Diseñado inicialmente para mostrar las funciones del mando DualSense de PlayStation, cada nivel presenta mecánicas nuevas: desde soplar al micrófono hasta usar el panel táctil. El juego mezcla plataformas tradicionales con interacción directa a través del control, lo que crea una conexión más física y divertida con el entorno. Además, cada salto y movimiento responde con precisión, lo que hace que jugar se sienta natural y placentero. Los enfrentamientos con jefes, puzzles variados y desafíos ocultos mantienen la experiencia fresca y sorprendente.
+      </p>
+
+      <p id="personajes">
+        Aunque Astro es el único personaje jugable, el universo está lleno de pequeños bots que rinden homenaje a clásicos de PlayStation. Desde Kratos hasta Nathan Drake, cada cameo está diseñado con cariño y atención al detalle. Estos personajes no hablan, pero sus animaciones cuentan pequeñas historias visuales que encantan tanto a veteranos como a nuevos jugadores. Astro mismo es un personaje sin voz, pero lleno de personalidad, logrando conectar con el jugador a través de su expresión corporal y gestos adorables. Su capacidad de empatizar sin palabras lo convierte en un símbolo accesible y universal del gaming.
+      </p>
+
+      <p id="exploracion">
+        La exploración es uno de los puntos más gratificantes del juego. Cada mundo está lleno de secretos, caminos alternativos, plataformas escondidas y coleccionables que invitan a mirar cada rincón. Algunos secretos requieren observar el entorno desde otros ángulos o interactuar con elementos del escenario, lo cual aprovecha el diseño tridimensional del espacio. La recompensa no es solo visual, sino emocional: rescatar a cada pequeño bot se convierte en una pequeña victoria personal. También se desbloquean elementos de un museo virtual donde se celebran momentos clave de la historia de PlayStation.
+      </p>
+
+      <p id="decisiones">
+        Si bien Astro Bot no ofrece un sistema de decisiones al estilo de un RPG, cada elección del jugador se traduce en una forma de interactuar con el mundo. Decidir explorar más a fondo, resolver un acertijo opcional o encontrar una referencia oculta enriquece la experiencia general. El diseño está cuidadosamente curado para que cada acción tenga una respuesta satisfactoria, premiando la curiosidad y el ingenio con alegría genuina. Es una aventura que no busca dramatismo, sino pura diversión. La libertad de ritmo permite al jugador decidir cuánto tiempo dedicar a cada rincón, sin penalizaciones.
+      </p>
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Baldur's Gate 3</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      color: #f5e8c7;
+      position: relative;
+      z-index: 0;
+    }
+
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.4);
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #ffca28;
+      text-shadow: 0 0 10px rgba(255, 202, 40, 0.6);
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(43, 37, 82, 0.6);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(255, 202, 40, 0.3);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #f5e8c7;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(80, 60, 20, 0.1);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(255, 202, 40, 0.3);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #ffca28;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #d6cbb3;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 202, 40, 0.2);
+      color: #ffca28;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: #f5e8c7;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #ffca28;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/Baldur-Gate-3.mp4.mp4" type="video/mp4">
+  </video>
+
+  <header>
+    <h1>Baldur's Gate 3</h1>
+  </header>
+
+  <main>
+    <section class="description">
+      <p id="graficos">
+  Baldur's Gate 3 es una obra maestra del rol moderno que destaca por su meticulosa atención al detalle y por su fidelidad a las reglas del universo de Dungeons & Dragons. Los gráficos presentan entornos vibrantes y realistas, desde mazmorras sombrías hasta ciudades llenas de vida. Cada personaje, hechizo y animación refleja una dedicación artística sobresaliente que contribuye a la inmersión total del jugador.
+</p>
+
+<p id="historia">
+  La narrativa de Baldur's Gate 3 es profunda, compleja y constantemente reactiva a tus decisiones. Inspirada en la rica tradición de Forgotten Realms, la historia está llena de giros inesperados, traiciones, alianzas y momentos emocionales. Los diálogos ramificados permiten múltiples desenlaces, lo que convierte cada partida en una experiencia única.
+</p>
+
+<p id="jugabilidad">
+  El sistema de jugabilidad combina estrategia, libertad y profundidad. Utilizando el sistema de combate por turnos basado en D&D 5ª edición, cada enfrentamiento se convierte en un rompecabezas táctico. El entorno interactivo, las clases personalizables y las múltiples opciones de resolución permiten abordar cada situación de distintas maneras, recompensando la creatividad del jugador.
+</p>
+
+<p id="personajes">
+  En cuanto a los personajes, el juego ofrece una galería diversa y fascinante. Cada compañero tiene su propia historia, motivaciones y secretos que se revelan a medida que avanzas. Tus decisiones pueden estrechar lazos, generar conflictos o incluso cambiar su destino. El elenco incluye desde guerreros atormentados hasta místicos con oscuros pasados, todos con voces y actuaciones memorables.
+</p>
+
+<p id="exploracion">
+  La exploración es uno de los pilares que sostienen la experiencia de Baldur's Gate 3. Desde bosques encantados hasta ruinas olvidadas, cada ubicación está diseñada con detalle y propósito. Hay múltiples caminos ocultos, trampas, tesoros y eventos aleatorios que recompensan la curiosidad y el espíritu aventurero. Nada es lo que parece, y cada rincón puede guardar una sorpresa.
+</p>
+
+<p id="decisiones">
+  Finalmente, el sistema de decisiones y consecuencias es uno de los más complejos jamás implementados. Cada elección, ya sea en combate, diálogo o exploración, tiene el potencial de cambiar el curso de la historia. El juego te desafía a asumir la responsabilidad de tus actos, creando un mundo dinámico donde tus acciones importan más que nunca.
+</p>
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

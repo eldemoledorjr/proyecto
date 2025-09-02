@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sekiro: Shadows Die Twice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+      background: transparent;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent !important;
+      color: #f5e8c7;
+      position: relative;
+      z-index: 0;
+    }
+
+    #background-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.35);
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #ffca28;
+      text-shadow: 0 0 12px rgba(255, 202, 40, 0.8);
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(43, 37, 82, 0.4);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #e6d9b8;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(30, 27, 60, 0.3);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.4);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #ffca28;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+      text-shadow: 0 0 6px #ffca28cc;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #d6cbb3;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 202, 40, 0.15);
+      color: #ffca28;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: #ffca28;
+      margin-top: 3rem;
+      text-shadow: 0 0 6px #ffca28aa;
+    }
+
+    footer a {
+      color: #ffca28;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/Sekiro.mp4.mp4" type="video/mp4" />
+  </video>
+
+  <header>
+    <h1>Sekiro: Shadows Die Twice</h1>
+  </header>
+
+  <main>
+    <section class="description">
+     <p id="graficos">
+  <strong>Sekiro: Shadows Die Twice</strong> deslumbra con un apartado visual que recrea un Japón feudal oscuro, místico y peligroso. Desde bosques neblinosos y castillos en ruinas hasta templos ocultos entre montañas, cada escenario está cargado de atmósfera. La iluminación dramática, las partículas ambientales y los efectos climáticos elevan la tensión narrativa y dan vida a un mundo donde la belleza y el horror conviven.
+</p>
+
+<p id="historia">
+  La historia gira en torno a "Lobo", un shinobi marcado por la pérdida y el deber, que lucha por proteger a su joven señor, Kuro, portador de una sangre divina codiciada por muchos. La trama mezcla tragedia, redención y mitología japonesa, mientras se despliega en un mundo donde los vínculos de honor se ponen a prueba frente a la ambición y lo sobrenatural. Las traiciones, los sacrificios y las decisiones morales marcan el camino hacia uno de sus múltiples finales.
+</p>
+
+<p id="jugabilidad">
+  Sekiro redefine el combate de acción con un sistema centrado en la postura y el parry, donde atacar y defender son parte de una danza letal. Olvida la resistencia: aquí el ritmo es el alma. El juego exige precisión, paciencia y reflejos, premiando la agresividad táctica. El sigilo, las herramientas shinobi y las habilidades desbloqueables añaden profundidad a un sistema desafiante y altamente satisfactorio.
+</p>
+
+<p id="personajes">
+  Los personajes son enigmáticos y llenos de matices. Desde el escultor atormentado hasta genios de la espada como Genichiro o Isshin Ashina, todos tienen pasados marcados por la guerra y la espiritualidad. El protagonista, Lobo, habla poco pero su viaje es profundamente introspectivo, y cada encuentro con aliados y enemigos deja huella tanto en la historia como en el jugador.
+</p>
+
+<p id="exploracion">
+  La exploración es vertical, fluida y gratificante. Gracias al gancho y la movilidad del protagonista, Sekiro te permite alcanzar tejados, desfiladeros y templos ocultos que esconden secretos, atajos y enfrentamientos opcionales. La arquitectura del mundo interconectado premia la curiosidad con mejoras permanentes, objetos raros y escenas que enriquecen el lore sin necesidad de exposición directa.
+</p>
+
+<p id="decisiones">
+  Las decisiones que tomas a lo largo del juego —incluidas conversaciones clave y eventos específicos— afectan drásticamente el desenlace de la historia, desbloqueando distintos finales. Estas elecciones, muchas veces sutiles, dan peso a la narrativa y motivan múltiples partidas. Además, la forma en que enfrentas cada combate o jefe refleja tu crecimiento como shinobi.
+</p>
+
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const id = link.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({ top: center, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

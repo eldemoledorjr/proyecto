@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>It Takes Two</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: black;
+      color: #fff;
+      position: relative;
+    }
+
+    #background-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      filter: brightness(0.5);
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #ffcc00;
+      text-shadow: 0 0 10px rgba(255, 204, 0, 0.8);
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(20, 10, 50, 0.75);
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(255, 204, 0, 0.2);
+      backdrop-filter: blur(6px);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.8rem;
+      line-height: 1.7;
+      color: #ffeedd;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 0 15px rgba(255, 204, 0, 0.2);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #ffcc00;
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 204, 0, 0.1);
+      padding: 1rem;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #ffeedd;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 204, 0, 0.25);
+      color: #ffcc00;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: transparent; 
+      color: #ffcc00; 
+      margin-top: 3rem;
+    }
+
+    a {
+      color: #ffcc00;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/It-takes-two.mp4.mp4" type="video/mp4">
+  </video>
+
+  <header>
+    <h1>It Takes Two</h1>
+  </header>
+
+  <main>
+    <section class="description">
+     <p id="graficos">
+  Con un estilo artístico vibrante y fantástico, <em>It Takes Two</em> mezcla mundos oníricos con objetos cotidianos a escala miniatura. Cada nivel es visualmente único, desde un reloj mecánico gigante hasta un mundo hecho de nieve y luz. Las animaciones son suaves y expresivas, reflejando la emoción de los protagonistas y el constante cambio de escenario. La dirección de arte crea un contraste hermoso entre lo mágico y lo cotidiano, haciendo que cada pantalla se sienta como una pintura interactiva.
+</p>
+
+<p id="historia">
+  La historia gira en torno a Cody y May, una pareja que enfrenta una separación, transformados en muñecos por un hechizo. A través de una aventura mágica y llena de metáforas emocionales, ambos deben colaborar para regresar a su forma humana y, quizás, salvar su relación. Es una historia conmovedora sobre empatía, crecimiento y amor. La narrativa se desarrolla con ritmo cinematográfico, alternando momentos cómicos y dramáticos de forma equilibrada, involucrando al jugador emocionalmente.
+</p>
+
+<p id="jugabilidad">
+  Diseñado exclusivamente para dos jugadores, la jugabilidad se basa en la cooperación: cada jugador tiene habilidades únicas y deben trabajar juntos para superar desafíos. Ningún nivel repite mecánicas, lo que mantiene la experiencia fresca y divertida desde principio a fin. Es uno de los mejores ejemplos de diseño cooperativo en videojuegos. La precisión con la que se combinan plataformas, puzzles y mecánicas únicas demuestra un diseño cuidado al milímetro, pensado para el disfrute conjunto.
+</p>
+
+<p id="personajes">
+  Cody y May, aunque al principio distantes, muestran evolución emocional a lo largo del juego. El Dr. Hakim, un excéntrico libro del amor, guía la historia con humor. Otros personajes secundarios como Rose, su hija, añaden profundidad emocional. Todos están animados con un carisma entrañable que equilibra humor y corazón. Las voces y expresiones faciales refuerzan el vínculo emocional con los jugadores, dándoles vida más allá del guion.
+</p>
+
+<p id="exploracion">
+  Cada mundo ofrece caminos ocultos, coleccionables y minijuegos que invitan a la exploración y la competencia amistosa. Aunque es lineal, el diseño estimula mirar más allá del camino principal. Explorar no solo enriquece la historia, sino que ofrece momentos divertidos y sorpresas escondidas. Algunos escenarios permiten pausas para simplemente jugar por jugar, lo que refuerza el espíritu lúdico del juego y fortalece la relación entre jugadores.
+</p>
+
+<p id="decisiones">
+  Aunque no tiene decisiones múltiples, la experiencia se centra en cómo los jugadores cooperan, resuelven problemas y se comunican. Cada decisión de movimiento y sincronización influye en el éxito conjunto, lo que convierte cada momento en una prueba de entendimiento mutuo. Es un juego que fortalece la conexión entre quienes lo juegan. La mecánica relacional se convierte en la verdadera toma de decisiones: ¿cómo elegimos trabajar juntos?
+</p>
+
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

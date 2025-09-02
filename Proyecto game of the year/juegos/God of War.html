@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>God of War</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      color: #e1d8c8;
+      position: relative;
+      z-index: 0;
+    }
+
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.35) saturate(1.3);
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #b35a27;
+      text-shadow: 0 0 10px rgba(179, 90, 39, 0.7);
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(71, 47, 26, 0.7);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(179, 90, 39, 0.5);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #e1d8c8;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(179, 90, 39, 0.15);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(179, 90, 39, 0.5);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #b35a27;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #d6c8b1;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(179, 90, 39, 0.3);
+      color: #b35a27;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: #e1d8c8;
+      margin-top: 3rem;
+    }
+
+    a {
+      color: #b35a27;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/God-of-war.mp4.mp4" type="video/mp4">
+  </video>
+
+  <header>
+    <h1>God of War</h1>
+  </header>
+
+  <main>
+    <section class="description">
+      <p id="graficos">
+  God of War deslumbra con un apartado visual cinematográfico, donde cada escenario nórdico está meticulosamente diseñado. Desde bosques cubiertos de nieve hasta templos antiguos y reinos místicos, el juego crea una atmósfera épica que combina mitología y naturaleza salvaje. La iluminación dinámica, el detalle en los modelos y las animaciones faciales elevan cada escena a nivel de una película interactiva.
+</p>
+
+<p id="historia">
+  La narrativa presenta una nueva etapa en la vida de Kratos, ahora como padre. Junto a su hijo Atreus, emprende un viaje emocional que va más allá de la violencia: es un relato de redención, legado y crecimiento personal. Ambientada en un universo inspirado en la mitología nórdica, la historia entrelaza enfrentamientos contra dioses con momentos íntimos de reflexión y tensión familiar.
+</p>
+
+<p id="jugabilidad">
+  El combate es visceral y estratégico, con un enfoque más táctico que en entregas anteriores. Kratos empuña el hacha Leviatán, capaz de lanzar y regresar como un boomerang, y desarrolla habilidades rúnicas y mágicas. La cámara al hombro, sin cortes durante toda la aventura, intensifica la inmersión. Atreus también juega un papel activo, ayudando en combate y resolviendo acertijos con su arco y conocimiento.
+</p>
+
+<p id="personajes">
+  Kratos muestra una evolución profunda, pasando de ser un guerrero impulsivo a un padre reservado que lucha por enseñar sin repetir sus errores. Atreus, curioso e impulsivo, representa la esperanza y el conflicto generacional. Otros personajes como Freya, Mimir o Baldur enriquecen la trama con motivaciones complejas y un desarrollo memorable que da peso al mundo y sus conflictos.
+</p>
+
+<p id="exploracion">
+  Midgard y los otros reinos ofrecen un diseño semiabierto lleno de secretos, desafíos opcionales, cofres ocultos y zonas que se desbloquean con nuevas habilidades. La exploración premia la curiosidad y profundiza en la mitología, mostrando que cada rincón cuenta una historia —ya sea a través de ruinas, grabados rúnicos o voces del pasado.
+</p>
+
+<p id="decisiones">
+  Aunque la historia sigue una línea principal, las elecciones en diálogos, en la crianza de Atreus y en el desarrollo del personaje tienen un impacto emocional. Las mejoras y caminos opcionales que eliges cambian el curso del viaje, añadiendo capas de personalización tanto en el combate como en la narrativa.
+</p>
+
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

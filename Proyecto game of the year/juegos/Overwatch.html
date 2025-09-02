@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Overwatch</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      color: white;
+      position: relative;
+      z-index: 0;
+    }
+
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      filter: brightness(0.4); 
+    }
+
+    header {
+      background: transparent;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: #ffaa00;
+      text-shadow: 0 0 10px rgba(255, 170, 0, 0.6);
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .description {
+      flex: 2;
+      background-color: rgba(40, 25, 0, 0.6);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(255, 170, 0, 0.3);
+    }
+
+    .description p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      color: #ffffff;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: rgba(255, 170, 0, 0.1);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(255, 170, 0, 0.3);
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      color: #ffaa00;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 0.5rem 0;
+    }
+
+    .sidebar a {
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: gray;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 170, 0, 0.2);
+      color: #ffaa00;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: transparent;
+      color: white;
+      margin-top: 3rem;
+    }
+
+    a {
+      color: #ffaa00;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline id="background-video">
+    <source src="../videos/Overwatch.mp4.mp4" type="video/mp4">
+</video>
+
+  <header>
+    <h1>Overwatch</h1>
+  </header>
+
+  <main>
+    <section class="description">
+      <p id="graficos">
+  Overwatch destaca por su estilo visual vibrante y estilizado, con escenarios futuristas cuidadosamente diseñados. Cada mapa posee una identidad única, desde ciudades utópicas llenas de luz hasta zonas en conflicto con atmósferas tensas, todo con una estética pulida que combina elementos heroicos y tecnológicos.
+</p>
+
+<p id="historia">
+  Aunque principalmente enfocado en el multijugador, Overwatch ofrece una narrativa profunda y expansiva. El conflicto entre humanos y ómnicos, junto a la disolución del equipo original, construyen un universo rico en trasfondo. Cinemáticas, cómics y eventos regulares enriquecen la historia de cada héroe, creando conexiones emocionales con los jugadores.
+</p>
+
+<p id="jugabilidad">
+  Basado en combates 6 contra 6 y otros modos, el juego enfatiza la cooperación táctica. Cada héroe posee habilidades únicas que deben combinarse estratégicamente para lograr la victoria. La diversidad de roles —tanques, sanadores y daños— aporta profundidad y una rejugabilidad constante.
+</p>
+
+<p id="personajes">
+  El elenco de héroes es uno de sus grandes atractivos. Desde Tracer hasta Reinhardt, cada personaje cuenta con historia, personalidad y estilo propios. Sus animaciones, líneas de voz y habilidades únicas los hacen memorables y fomentan una conexión cercana con el jugador.
+</p>
+
+<p id="exploracion">
+  Aunque no es un mundo abierto para explorar libremente, cada mapa invita a conocer rutas, atajos y puntos estratégicos. Dominar el terreno es crucial para el éxito en combate, y adaptarse a las distintas configuraciones del escenario es parte esencial del aprendizaje.
+</p>
+
+<p id="decisiones">
+  Las decisiones en Overwatch son principalmente tácticas: elegir el héroe adecuado, cambiar de personaje en el momento preciso y coordinar ultimates con el equipo. No hay historia ramificada, pero cada partida es única, determinada por las elecciones y habilidades de los jugadores, donde la estrategia y el timing marcan la diferencia.
+</p>
+
+    </section>
+
+    <aside class="sidebar">
+      <h3>TEMAS PRINCIPALES</h3>
+      <ul>
+        <li><a href="#graficos" class="scroll-link">Gráficos</a></li>
+        <li><a href="#historia" class="scroll-link">Historia</a></li>
+        <li><a href="#jugabilidad" class="scroll-link">Jugabilidad</a></li>
+        <li><a href="#personajes" class="scroll-link">Personajes</a></li>
+        <li><a href="#exploracion" class="scroll-link">Exploración</a></li>
+        <li><a href="#decisiones" class="scroll-link">Decisiones</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p><a href="../proyecto game of the year.html">Volver a la línea de tiempo</a></p>
+    <p>© 2025 Game of the Year - Página informativa</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').substring(1);
+        const target = document.getElementById(id);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          const offset = window.pageYOffset + rect.top;
+          const center = offset - (window.innerHeight / 2) + (rect.height / 2);
+          window.scrollTo({
+            top: center,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

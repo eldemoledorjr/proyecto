@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game of the Year Timeline</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Rubik', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #001f3f, #004080);
+      color: white;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(circle, rgba(255, 204, 0, 0.15) 10%, rgba(0, 0, 0, 0) 70%), url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+      opacity: 0.25;
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: linear-gradient(135deg, #002f5f, #004d99);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+      border-bottom: 6px solid #ffcc00;
+      position: relative;
+    }
+
+    .title-box {
+      display: inline-block;
+      padding: 1rem 2rem;
+      border: 6px solid white;
+      background: linear-gradient(90deg, #ffcc00, #ffaa00);
+      text-transform: uppercase;
+    }
+
+   
+   header.overlay-header {
+  text-align: center;
+  padding: 5rem 1rem;
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(4px); 
+  position: relative;
+  z-index: 2;
+}
+
+.main-title {
+  font-size: 4rem;
+  color: #ffcc00;
+  text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.8);
+  margin: 0;
+}
+
+.main-subtitle {
+  font-size: 2rem;
+  color: #ffffff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  margin-top: 1rem;
+}
+
+    .timeline-container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 4rem auto;
+      position: relative;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8rem;
+      position: relative;
+    }
+
+    .line {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 5px;
+      height: 100%;
+      background: linear-gradient(180deg, #ffcc00, white);
+      box-shadow: 0 0 15px rgba(255, 204, 0, 0.8);
+    }
+
+    .event-container {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  position: relative;
+ 
+}
+
+
+.timeline .event-container:nth-child(odd) {
+  justify-content: flex-start;
+}
+
+.timeline .event-container:nth-child(even) {
+  justify-content: flex-end;
+}
+
+
+.timeline .event-container:nth-child(even) .event {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+
+    .event {
+      display: flex;
+      align-items: center;
+      background: rgba(0, 64, 128, 0.9);
+      padding: 2rem;
+      border-radius: 14px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 44%;
+      cursor: pointer;
+    }
+
+    .event:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    }
+
+   .event {
+  position: relative;
+  width: 44%;
+  height: 100px; 
+  overflow: hidden;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.event video,
+.event img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+.event:hover video,
+.event:hover img {
+  transform: scale(1.1);
+}
+
+.event h3 {
+  position: relative;
+  z-index: 2;
+  color: #ffcc00;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 1rem;
+  margin: 0;
+}
+
+    .event img:hover {
+      transform: scale(1.1);
+    }
+
+    .event h3 {
+      font-size: 1.6rem;
+      margin-left: 1rem;
+      font-weight: bold;
+      color: #ffcc00;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    .game-link {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .game-link:hover {
+      text-decoration: underline;
+    }
+
+    .side-menu {
+  position: fixed;
+  top: 0;
+  right: -500px;        
+  width: 350px;         
+  height: 100%;
+  background: linear-gradient(180deg, #001f3f, #002f5f);
+  padding: 2rem;
+  color: white;
+  box-shadow: -4px 0 10px rgba(0, 0, 0, 0.5);
+  transition: right 0.4s ease, width 0.4s ease;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.side-menu.open {
+  right: 0;
+  width: 600px;        
+}
+
+    .close-btn {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      font-size: 1.5rem;
+      background: none;
+      border: none;
+      color: #ffcc00;
+      cursor: pointer;
+    }
+
+    .video-container iframe {
+      width: 100%;
+      height: 400px;
+      margin-top: 1rem;
+    }
+
+    .view-more {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+      background: #ffcc00;
+      color: #001f3f;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      .event-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .event {
+        width: 85%;
+      }
+
+      .line {
+        display: none;
+      }
+    }
+    
+@media (min-width: 769px) {
+  body.menu-open .timeline-container {
+    margin-right: 700px; 
+  }
+}
+
+
+@media (max-width: 768px) {
+  .side-menu {
+    width: 100%;
+  }
+
+  .side-menu.open {
+    right: 0;
+    width: 100%;
+  }
+
+  body.menu-open .timeline-container {
+    margin-right: 0;
+  }
+}
+#backgroundVideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2; 
+  pointer-events: none; 
+}
+footer {
+  background: transparent; 
+  padding: 1rem 2rem;       
+}
+
+footer .rights {
+  color: white;
+  text-align: right;
+  margin: 0;
+  font-weight: normal;
+  border: none;   
+  text-transform: none;
+}
+
+    
+  </style>
+  </head>
+  <body>
+   <video autoplay muted loop id="backgroundVideo">
+    <source src="videos/goty-fondo.mp4.mp4" type="video/mp4" />
+  </video>
+  <div class="overlay-wrapper">
+  </div>
+<header class="overlay-header">
+  <h1 class="main-title">Ganadores del premio GOTY</h1>
+  <h2 class="main-subtitle">Recopilacion de los juegos ganadores año a año</h2>
+</header>
+
+  <div class="timeline-container">
+    <div class="line"></div>
+
+    
+    <div class="timeline">
+      
+      <div class="event-container">
+        <div class="event" onclick="openMenu(0)">
+          <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnhtZmE3MTlmdHJpN2ZwcXczeWo3aXcxajcyeTcya2dtZ2Vka2p1dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/6uJoxCCjhIa89hwiYr/giphy.gif" alt="GIF fondo">
+          <h3>2024 - Astro Bot</h3>
+        </div>
+      </div>
+
+      <div class="event-container">
+        <div class="event" onclick="openMenu(1)">
+          <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXlraXlzcGplZjdhMXI4OXducmM4djE0eWdkY200aDhsNXFnemJweiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8SNHEWM66EE9WF5xUi/giphy.gif" alt="GIF animado">
+          <h3>2023 - Elden Ring</h3>
+        </div>
+      </div>
+
+      <div class="event-container">
+        <div class="event" onclick="openMenu(2)">
+          <img src="https://giffiles.alphacoders.com/219/219996.gif" alt="GIF animado">
+          <h3>2022 - Baldur's Gate 3</h3>
+        </div>
+      </div>
+
+      <div class="event-container">
+        <div class="event" onclick="openMenu(3)">
+         <img src="imagenes/it takes two.jpg" alt="It Takes Two portada" alt="Imagen fondo">
+          <h3>2021 - It Takes Two</h3>
+        </div>
+      </div>
+
+      <div class="event-container">
+        <div class="event" onclick="openMenu(4)">
+          <div style="text-align: center;">
+            <div class="gif-container">
+            <img src="https://i.gifer.com/1sJx.gif" alt="The Last of Us GIF">
+          </div>
+          </div>
+          <h3>2020 - The Last of Us Parte II </h3>
+        </div>
+      </div>
+
+      <div class="event-container">
+        <div class="event" onclick="openMenu(5)">
+          <img src="imagenes/sekiro.jpg" alt="Sekiro Shadows Die Twice" alt="Imagen fondo">
+          <h3>2019 - Sekiro Shadows Die Twice </h3>
+        </div>
+      </div>
+
+      <div class="event-container">
+        <div class="event" onclick="openMenu(6)">
+          <img src="imagenes/god of war.jpg" alt="God of War">
+          <h3>2018 - God of War</h3>
+        </div>
+      </div>
+
+      
+      <div class="event-container">
+        <div class="event" onclick="openMenu(7)">
+          <img src="imagenes/zelda.jpg" alt="The Legend of Zelda: Breath of the Wild">
+          <h3>2017 -The Legend of Zelda: Breath of the Wild </h3>
+        </div>
+      </div>
+
+      <div class="event-container">
+        <div class="event" onclick="openMenu(8)">
+          <img src="imagenes/overwatch.jpg" alt="Overwatch">
+          <h3>2016 - Overwatch</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="sideMenu" class="side-menu">
+    <button class="close-btn" onclick="closeMenu()">×</button>
+    <h2 id="gameTitle">Título</h2>
+    <p id="gameDesc">Descripción</p>
+    <div class="video-container">
+      <iframe id="gameVideo" src="" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <a id="viewMore" href="#" class="view-more">Ver más</a>
+  </div>
+
+  
+      <footer>
+    <p>© 2025 Game of the Year Timeline. Todos los derechos reservados.</p>
+  
+</footer>
+
+  <script>
+    const games = [
+      {
+        title: "Astro Bot",
+        desc: `Astro Bot es una encantadora aventura de plataformas en VR que demuestra el poder creativo de PlayStation.`,
+        video: "https://www.youtube.com/embed/wHMNQzLG_Jg",
+        link: "juegos/astro_bot.html"
+      },
+      {
+        title: "Elden Ring",
+        desc: `Elden Ring es un RPG de acción con mundo abierto desarrollado por FromSoftware, aclamado por su jugabilidad desafiante y narrativa profunda.`,
+        video: "https://www.youtube.com/embed/E3Huy2cdih0",
+        link: "juegos/Elden_Ring.html"
+      },
+      {
+        title: "Baldur's Gate 3",
+        desc: `Baldur's Gate 3 es un juego de rol táctico basado en D&D, que ofrece narrativa ramificada, combates por turnos y multijugador.`,
+        video: "https://www.youtube.com/embed/XuCfkgaaa08",
+        link: "juegos/baldurs_gate_3.html"
+      },
+      {
+        title: "It Takes Two",
+        desc: `It Takes Two es un juego cooperativo de aventuras y plataformas que cuenta la historia de una pareja en proceso de separación.`,
+        video: "https://www.youtube.com/embed/ohClxMmNLQQ",
+        link: "juegos/it_takes_two.html"
+      },
+      {
+        title: "The Last of Us Parte II",
+        desc: `The Last of Us Parte II es un juego de acción y aventura que explora temas de venganza, pérdida y redención, a través de una narrativa intensa y emocional ambientada en un mundo postapocalíptico.`,
+        video: "https://www.youtube.com/embed/BO1HAm_XYS8",
+        link: "juegos/The last of us.html"
+      },
+      {
+        title: "Sekiro: Shadows Die Twice",
+        desc: `Sekiro es un juego de acción y aventura que destaca por su combate desafiante y dinámico, ambientado en un Japón feudal lleno de samuráis y criaturas sobrenaturales.`,
+        video: "https://www.youtube.com/embed/aUnEezrBFoA",
+        link: "juegos/sekiro.html"
+      },
+      {
+        title: "God of War",
+        desc: `God of War es una reinvención de la saga mitológica nórdica de Kratos, con narrativa emocional y combate intenso.`,
+        video: "https://www.youtube.com/embed/K0u_kAWLJOA",
+        link: "juegos/God of War.html"
+      },
+     
+      {
+        title: "The Legend of Zelda: Breath of the Wild",
+        desc: `The Legend of Zelda: Breath of the Wild es un juego de acción y aventura que destaca por su mundo abierto enorme y detallado, donde los jugadores exploran libremente, resuelven acertijos y enfrentan enemigos en un entorno lleno de maravillas y desafíos.`,
+        video: "https://www.youtube.com/embed/KzQRiYqt6LY",
+        link: "juegos/Zelda.html"
+      },
+      {
+        title: "Overwatch",
+        desc: `Overwatch es un shooter en equipo con héroes únicos, centrado en la estrategia, el trabajo en equipo y habilidades especiales.`,
+        video: "https://www.youtube.com/embed/dushZybUYnM",
+        link: "juegos/Overwatch.html"
+      },
+    ];
+
+   function openMenu(index) {
+  const game = games[index];
+  document.getElementById("gameTitle").innerText = game.title;
+  document.getElementById("gameDesc").innerText = game.desc;
+  document.getElementById("gameVideo").src = game.video;
+  document.getElementById("viewMore").href = game.link;
+  document.getElementById("sideMenu").classList.add("open");
+
+ 
+  document.body.classList.add("menu-open");
+}
+
+function closeMenu() {
+  document.getElementById("sideMenu").classList.remove("open");
+  document.getElementById("gameVideo").src = "";
+
+  
+  document.body.classList.remove("menu-open");
+}
+  </script>
+</body>
+</html>
